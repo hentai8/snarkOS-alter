@@ -43,8 +43,8 @@ members = [
 ]
 
 [workspace.dependencies.snarkvm]
-#path = "../snarkVM"
-version = "=5.0.0"
+path = "../snarkVM"
+#version = "=5.0.0"
 default-features = false
 
 [workspace.dependencies.anyhow]
